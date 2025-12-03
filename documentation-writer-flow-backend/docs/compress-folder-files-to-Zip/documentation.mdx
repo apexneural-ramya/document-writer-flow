@@ -1,0 +1,116 @@
+```
+# Project Documentation for ZipFiles
+
+## Project Overview
+
+The ZipFiles project is a Python utility designed to facilitate the handling of ZIP files. It provides functionalities to create, extract, and manipulate ZIP archives efficiently. This project aims to simplify the process of working with ZIP files, making it accessible for developers and users who require quick and reliable ZIP file management.
+
+## Quick Start Guide
+
+### Installation
+
+To get started with ZipFiles, you need to have Python installed on your machine. You can install the required dependencies using pip. Follow these steps:
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/zipfiles.git
+   cd zipfiles
+   ```
+
+2. Install the required packages:
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+### Basic Usage
+
+Once the installation is complete, you can start using the ZipFiles utility. Here’s a simple example of how to create a ZIP file:
+
+```python
+from zipfiles import ZipFiles
+
+# Create an instance of ZipFiles
+zip_util = ZipFiles()
+
+# Create a ZIP file
+zip_util.create_zip('example.zip', ['file1.txt', 'file2.txt'])
+```
+
+To extract files from a ZIP archive:
+
+```python
+zip_util.extract_zip('example.zip', 'output_directory/')
+```
+
+## Architecture Overview
+
+The ZipFiles project consists of a single Python file, `zipfiles.py`, which contains all the core functionalities for ZIP file manipulation. The architecture is designed to be modular and easy to extend. Below are the key components:
+
+- **zipfiles.py**: This is the main file that contains the implementation of the ZIP file handling functionalities, including methods for creating and extracting ZIP files.
+
+## API/Usage Examples
+
+### Creating a ZIP File
+
+To create a ZIP file, you can use the `create_zip` method. Here’s how it works:
+
+```python
+def create_zip(zip_name, file_list):
+    """Creates a ZIP file with the given name containing the specified files."""
+    # Implementation here
+```
+
+**Example:**
+
+```python
+zip_util.create_zip('my_archive.zip', ['document.txt', 'image.png'])
+```
+
+### Extracting a ZIP File
+
+To extract files from a ZIP archive, use the `extract_zip` method:
+
+```python
+def extract_zip(zip_name, output_directory):
+    """Extracts the contents of the ZIP file to the specified directory."""
+    # Implementation here
+```
+
+**Example:**
+
+```python
+zip_util.extract_zip('my_archive.zip', './extracted/')
+```
+
+### Listing Contents of a ZIP File
+
+You can also list the contents of a ZIP file:
+
+```python
+def list_zip_contents(zip_name):
+    """Lists the contents of the specified ZIP file."""
+    # Implementation here
+```
+
+**Example:**
+
+```python
+contents = zip_util.list_zip_contents('my_archive.zip')
+print(contents)
+```
+
+## Configuration
+
+The ZipFiles utility does not require extensive configuration. However, you can customize the following settings:
+
+- **Default Output Directory**: You can set a default output directory for extracted files by modifying the `DEFAULT_OUTPUT_DIR` variable in `zipfiles.py`.
+
+- **Compression Level**: If you wish to adjust the compression level when creating ZIP files, you can modify the `compression_level` parameter in the `create_zip` method.
+
+## Conclusion
+
+The ZipFiles project provides a straightforward and efficient way to manage ZIP files in Python. With its simple API and easy-to-follow examples, users can quickly integrate ZIP file handling into their applications. For more advanced usage and features, feel free to explore the source code in `zipfiles.py`.
+
+For further questions or contributions, please refer to the project's GitHub repository.
+```
+

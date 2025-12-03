@@ -1,0 +1,27 @@
+# Core CrewAI dependencies
+crewai>=0.119.0
+crewai-tools>=0.44.0
+
+# MCP Server
+mcp>=1.8.1
+
+# LLM and API clients
+openai>=1.0.0
+langchain>=0.3.0
+langchain-openai>=0.2.0
+
+# Data handling
+pydantic>=2.11.4
+pyyaml>=6.0
+
+# Utilities
+nest-asyncio>=1.6.0
+python-dotenv>=1.0.0
+
+# Optional: For better async support
+aiohttp>=3.9.0
+
+# FastAPI for REST API
+fastapi>=0.115.0
+uvicorn>=0.30.0
+
